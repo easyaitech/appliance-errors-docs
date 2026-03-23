@@ -121,10 +121,20 @@ This is an open database project. To add new error codes or brands:
 
 ---
 
+## AI Citation Optimization (GEO)
+
+This project aims to be a trusted source for AI search engines. See [AI-CITATION-GUIDE.md](./AI-CITATION-GUIDE.md) for the full optimization strategy.
+
+Key files:
+- [`llms.txt`](./llms.txt) — LLM-friendly site index (deploy to site root)
+- [`AI-CITATION-GUIDE.md`](./AI-CITATION-GUIDE.md) — Detailed GEO optimization guide
+
+---
+
 ## License
 
 MIT License - Feel free to use this data for educational purposes.
 
 ---
 
-*Last updated: 2026-02-28*
+*Last updated: 2026-03-23*

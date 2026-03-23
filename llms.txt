@@ -1,0 +1,34 @@
+# Appliance Error Codes Database
+
+> A comprehensive open database of error codes and troubleshooting guides for major home appliances including washing machines and dishwashers from Samsung, LG, Haier, and more.
+
+This website provides detailed error code lookups for home appliances. Each error code page includes the error meaning, possible causes, and step-by-step troubleshooting instructions. The database is organized by brand, appliance category, and model number.
+
+## Brands
+
+- [Haier Appliance Error Codes](https://appliancecodebase.com/haier/): Error codes for Haier washing machines (UK/Europe market)
+- [Samsung Appliance Error Codes](https://appliancecodebase.com/samsung/): Error codes for Samsung washing machines and dishwashers
+- [LG Appliance Error Codes](https://appliancecodebase.com/lg/): Error codes for LG washing machines and dishwashers
+
+## Washing Machines
+
+- [Haier Washing Machine Error Codes](https://appliancecodebase.com/haier/washer/): 12 models covered
+- [Samsung Washing Machine Error Codes](https://appliancecodebase.com/samsung/washer/): 12 models covered including WW22K6800AW-A2 (106 codes), CH5503 (111 codes)
+- [LG Washing Machine Error Codes](https://appliancecodebase.com/lg/washer/): Multiple models covered
+
+## Dishwashers
+
+- [Samsung Dishwasher Error Codes](https://appliancecodebase.com/samsung/dishwasher/): Including DW80R7061UG, DW80T6021SS
+- [LG Dishwasher Error Codes](https://appliancecodebase.com/lg/dishwasher/): Including LDP6810SS
+
+## Popular Models
+
+- [Samsung WW22K6800AW-A2 Error Codes](https://appliancecodebase.com/samsung/washer/ww22k6800aw-a2/): 106 error codes with troubleshooting
+- [Samsung CH5503 Error Codes](https://appliancecodebase.com/samsung/washer/ch5503/): 111 error codes with troubleshooting
+- [Samsung DORE00052A Error Codes](https://appliancecodebase.com/samsung/washer/dore00052a/): 99 error codes with troubleshooting
+- [Samsung WD6000T Error Codes](https://appliancecodebase.com/samsung/washer/wd6000t/): 62 error codes with troubleshooting
+- [Haier HW80-B14979 Error Codes](https://appliancecodebase.com/haier/washer/hw80-b14979/): 38 error codes with troubleshooting
+
+## Optional
+
+- [About This Project](https://github.com/easyaitech/appliance-errors-docs): Open-source project documentation and contributing guide
